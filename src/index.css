@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+button{
+  cursor: pointer;
+}
+
+body{
+  background-color: #f3f4f6;
+}
+
+@theme {
+  --color-custom-orange: #ec6323;
+  --color-custom-gray: #f3f4f6;
+  --color-custom-red: #ff0000;
+  --color-custom-blue: #4b5563;
+  --color-custom-green: #4bb543;
+}
+
+/* index.css */
+.swiper-slide-active img {
+  transform: scale(1.1);
+}
